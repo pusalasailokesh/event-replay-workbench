@@ -1,0 +1,6 @@
+{"event_id":"evt-001","object_key":"raw/customer/file1.csv","event_time":"2024-07-01T08:00:00","size":1200}
+{"event_id":"evt-002","object_key":"raw/customer/file2.csv","event_time":"2024-07-01T08:15:00","size":980}
+{"event_id":"evt-003","object_key":"raw/customer/file1.csv","event_time":"2024-07-01T08:30:00","size":1200}
+{"event_id":"evt-004","object_key":"raw/account/file1.csv","event_time":"2024-07-02T10:00:00","size":1450}
+{"event_id":"evt-005","object_key":"raw/account/file2.csv","event_time":"2024-07-03T12:00:00","size":1600}
+
